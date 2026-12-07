@@ -1,0 +1,7 @@
+# Never commit keys or secrets
+id_*
+*.pem
+*.key
+authorized_keys
+known_hosts
+*.bak

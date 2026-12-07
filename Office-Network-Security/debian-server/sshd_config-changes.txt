@@ -1,0 +1,5 @@
+# Lines changed in /etc/ssh/sshd_config on the Debian server
+# Check with: sudo sshd -t     Apply with: sudo systemctl restart ssh
+Port 44444
+PubkeyAuthentication yes
+PasswordAuthentication no

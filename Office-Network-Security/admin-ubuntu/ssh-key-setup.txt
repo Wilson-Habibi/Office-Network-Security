@@ -1,0 +1,5 @@
+# Run on the admin machine (Ubuntu). Never share or upload the private key (id_ed25519).
+ssh-keygen -t ed25519                                  # set a passphrase
+ssh-copy-id -p 44444 USER@192.168.56.101               # copies the PUBLIC key to the server
+ssh -p 44444 USER@192.168.56.101                       # login with the key
+ssh -p 44444 -o PubkeyAuthentication=no USER@192.168.56.101   # must fail: Permission denied (publickey)
